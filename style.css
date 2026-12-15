@@ -48,7 +48,7 @@ body {
     z-index: -2;
     pointer-events: none;
     background:
-        linear-gradient(180deg, rgba(5, 5, 8, .35), rgba(5, 5, 8, .75)),
+        linear-gradient(180deg, rgba(5, 5, 8, .6), rgba(5, 5, 8, .88)),
         url("images/nebula.jpg") center / cover no-repeat,
         var(--bg-primary);
 }
@@ -245,7 +245,10 @@ a:focus-visible {
     padding: 110px 30px;
 }
 
-#about,
+#about {
+    background: rgba(5, 5, 8, .45);
+    border-radius: 16px;
+}
 #research,
 #publications,
 #other-work,
@@ -273,9 +276,10 @@ a:focus-visible {
 }
 
 .section p {
-    font-size: 1.02rem;
+    font-size: 1.05rem;
     line-height: 1.95;
-    color: var(--text-secondary);
+    font-weight: 400;
+    color: #d9d4e8;
     margin-bottom: 18px;
 }
 
