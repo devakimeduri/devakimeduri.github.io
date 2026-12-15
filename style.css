@@ -48,12 +48,9 @@ body {
     z-index: -2;
     pointer-events: none;
     background:
-        radial-gradient(ellipse 45% 35% at 80% 38%, rgba(139, 112, 184, .20), transparent 70%),
-        radial-gradient(ellipse 40% 40% at 62% 66%, rgba(69, 75, 131, .22), transparent 70%),
-        radial-gradient(ellipse 50% 40% at 12% 90%, rgba(40, 35, 69, .55), transparent 70%),
-        linear-gradient(180deg, var(--bg-primary), var(--bg-secondary));
-    /* To use a real nebula photo instead, add it as the first layer:
-       url("images/nebula.jpg") center / cover no-repeat, */
+        linear-gradient(180deg, rgba(5, 5, 8, .35), rgba(5, 5, 8, .75)),
+        url("images/nebula.jpg") center / cover no-repeat,
+        var(--bg-primary);
 }
 
 #stars {
